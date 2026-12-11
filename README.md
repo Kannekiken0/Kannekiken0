@@ -2,7 +2,7 @@
   <img src="assets/profile-banner.jpeg" alt="Чёрно-белый автомобиль на ночной дороге" width="100%" />
 </p>
 
-<h1 align="center">Привет! Я Ахрор (Kaneki1) 👋</h1>
+<h1 align="center">Привет! Я Ахрор  </h1>
 
 <p align="center">
   <strong>Программная инженерия · C++ · Python · QA · 3D-моделирование</strong>
